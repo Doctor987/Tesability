@@ -1,46 +1,75 @@
 <style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+
 body{
-    font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg,#0f172a,#1e293b);
-    color:white;
+    font-family: 'Space Grotesk', sans-serif;
+    background: #F6F3EC;
+    background-image:
+        linear-gradient(rgba(20,60,50,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(20,60,50,0.05) 1px, transparent 1px);
+    background-size: 28px 28px;
+    color:#1F2E29;
     margin:0;
     padding:40px;
 }
 
 .container{
-    max-width:1000px;
+    max-width:960px;
     margin:auto;
-    background:rgba(255,255,255,0.05);
-    backdrop-filter: blur(10px);
-    padding:30px;
-    border-radius:20px;
-    box-shadow:0 0 20px rgba(0,0,0,0.3);
+    background:#FFFFFF;
+    padding:36px 44px;
+    border:1.5px solid #1F2E29;
+    box-shadow: 8px 8px 0 #1F2E29;
 }
 
 h1{
-    text-align:center;
-    color:#60a5fa;
-    font-size:3rem;
-    margin-bottom:10px;
+    font-family:'IBM Plex Mono', monospace;
+    text-align:left;
+    color:#1F2E29;
+    font-size:2.2rem;
+    letter-spacing:-0.5px;
+    margin-bottom:4px;
+    border-bottom:3px solid #2E7D5B;
+    padding-bottom:14px;
 }
 
 .subtitle{
-    text-align:center;
-    color:#cbd5e1;
+    font-family:'IBM Plex Mono', monospace;
+    text-align:left;
+    color:#5C6F67;
+    font-size:0.85rem;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
     margin-bottom:30px;
 }
 
 h2{
-    color:#38bdf8;
-    border-left:5px solid #38bdf8;
-    padding-left:10px;
+    font-family:'IBM Plex Mono', monospace;
+    color:#1F2E29;
+    background:#D8E7C8;
+    border-left:5px solid #2E7D5B;
+    padding:8px 12px;
+    font-size:1rem;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+h3{
+    font-family:'IBM Plex Mono', monospace;
+    color:#2E7D5B;
+    font-size:1.05rem;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    border-bottom:2px dashed #B8C4BB;
+    padding-bottom:8px;
+    margin-top:36px;
 }
 
 .card{
-    background:rgba(255,255,255,0.08);
+    background:#FBFAF6;
+    border:1px solid #D8DED8;
     padding:20px;
     margin:15px 0;
-    border-radius:15px;
 }
 
 li{
@@ -49,18 +78,34 @@ li{
 }
 
 a{
-    color:#60a5fa;
+    color:#2E7D5B;
     text-decoration:none;
+    border-bottom:1px solid #2E7D5B;
 }
 
 a:hover{
-    color:#a855f7;
+    color:#C1662F;
+    border-bottom-color:#C1662F;
+}
+
+strong{
+    color:#C1662F;
+    font-family:'IBM Plex Mono', monospace;
+    font-weight:600;
+}
+
+hr{
+    border:none;
+    border-top:2px dashed #B8C4BB;
+    margin:32px 0;
 }
 
 .footer{
-    text-align:center;
+    text-align:left;
     margin-top:40px;
-    color:#94a3b8;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.8rem;
+    color:#5C6F67;
 }
 </style>
 
@@ -115,5 +160,5 @@ a:hover{
 
 ---
 
-➡️ <a href="https://doctor987.github.io/Doctor987">Page Back</a><br>
-➡️ <a href="https://jotnp.github.io/">Bubby : นพดล สืบบุญ</a><br>
+➡️ <a href="https://doctor987.github.io/">Page Back</a><br>
+➡️ <a href="https://jotnp.github.io">Bubby : ธนภัทร อุ่มเพชร</a><br>
