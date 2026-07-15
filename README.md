@@ -161,4 +161,4 @@ hr{
 ---
 
 ➡️ <a href="https://doctor987.github.io/">Page Back</a><br>
-➡️ <a href="https://jotnp.github.io">Bubby : ธนภัทร อุ่มเพชร</a><br>
+➡️ <a href="https://jotnp.github.io/Testability/">Budduy : ธนภัทร อุ่มเพชร</a><br>
